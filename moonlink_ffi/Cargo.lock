@@ -53,8 +53,8 @@ dependencies = [
 
 [[package]]
 name = "moonlink_error"
-version = "0.0.1"
-source = "git+https://github.com/Mooncake-labs/moonlink.git?rev=c1a99ef01af878a5ffa77d1019ef4833a7907410#c1a99ef01af878a5ffa77d1019ef4833a7907410"
+version = "0.3.0"
+source = "git+https://github.com/Mooncake-labs/moonlink.git?tag=v0.3.0#db0ec14638971c16bc121a45be83aebaae95b292"
 dependencies = [
  "anyhow",
  "bincode",
@@ -72,8 +72,8 @@ dependencies = [
 
 [[package]]
 name = "moonlink_rpc"
-version = "0.0.1"
-source = "git+https://github.com/Mooncake-labs/moonlink.git?rev=c1a99ef01af878a5ffa77d1019ef4833a7907410#c1a99ef01af878a5ffa77d1019ef4833a7907410"
+version = "0.3.0"
+source = "git+https://github.com/Mooncake-labs/moonlink.git?tag=v0.3.0#db0ec14638971c16bc121a45be83aebaae95b292"
 dependencies = [
  "bincode",
  "moonlink_error",
